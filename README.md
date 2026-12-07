@@ -333,6 +333,9 @@ If one or more parking slots are available, the LED remains **OFF**.
 
 The status of each parking slot, number of available spaces, parking condition, and entry-gate status are transmitted through **USART2** and displayed on the **Wokwi Serial Monitor**.
 
+## output
+<img width="996" height="1601" alt="image" src="https://github.com/user-attachments/assets/d4c9f5cb-9797-43d3-aa3a-40ce2f3ec887" />
+
 ---
 
 ## Applications
